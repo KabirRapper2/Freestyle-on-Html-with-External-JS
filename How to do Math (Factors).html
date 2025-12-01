@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to do Math (Factors)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #34495e;
+        }
+
+        .example {
+            background-color: #ecf0f1;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+            margin: 15px 0;
+        }
+
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>How to do Math (Factors)</h1>
+    <ul>
+        <li>Factoer are number that can form another number.</li>
+        <li>There are 2 easy was to find the factors of a number.
+            1. Short division
+            2. Multiplication table(U Method)
+        </li>
+        <li>There are harder was to find factors. Click the button below to find them!</li>
+        <button a href="how to do math (Factors) the harder way.html">Click Here to to find the harder ways!</button>
+    </ul>
+    <section>
+        <p>Factors are whole numbers that multiply together to produce another number. For example, the factors of 12
+            are
+            1, 2, 3, 4, 6, and 12 because:</p>
+
+        <div class="example" aria-live="polite">
+            <p>1 × 12 = 12</p>
+            <p>2 × 6 = 12</p>
+            <p>3 × 4 = 12</p>
+        </div>
+
+        <h3>More about factors</h3>
+        <ul>
+            <li>Every number greater than 1 has at least two factors: 1 and itself.</li>
+            <li>A prime number has exactly two factors: 1 and the number.</li>
+            <li>A composite number has more than two factors.</li>
+            <li>1 is a special case: its only factor is 1.</li>
+        </ul>
+
+        <h3>Try it yourself</h3>
+        <p>Enter a positive integer to see its factors and factor pairs:</p>
+        <label for="factorInput">Number:</label>
+        <input id="factorInput" type="number" min="1" step="1" value="12" />
+        <button type="button" onclick="findFactors()">Find factors</button>
+
+        <div id="factorOutput" style="margin-top:10px;"></div>
+    </section>
+    <div class="example">
+        <p>1 × 12 = 12</p>
+        <p>2 × 6 = 12</p>
+        <p>3 × 4 = 12</p>
+    </div>
+    <h2>Finding Factors</h2>
+    <p>To find the factors of a number, you can follow these steps:</p>
+    <ol>
+        <li>Start with the number 1 and the number itself.</li>
+        <li>Check each number in between to see if it divides evenly into the target number.</li>
+        <li>If it does, it's a factor!</li>
+    </ol>
+    <h2>Example: Finding Factors of 18</h2>
+    <div class="example">
+        <p>1 × 18 = 18</p>
+        <p>2 × 9 = 18</p>
+        <p>3 × 6 = 18</p>
+    </div>
+
+    <p>The factors of 18 are: 1, 2, 3, 6, 9, and 18.</p>
+    <button onclick="myfunction()">Click me for encouragement!</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
